@@ -3,12 +3,13 @@ max-line-length = 88
 exclude = 
     .git,
     __pycache__,
-    .pytest_cache,
+    .pytest_cache__,
     .coverage,
     htmlcov,
     build,
     dist,
     *.egg-info
-ignore = 
-    E203,  # whitespace before ':'
-    W503,  # line break before binary operator
+
+# E203: whitespace before ':'
+# W503: line break before binary operator
+ignore = E203, W503
