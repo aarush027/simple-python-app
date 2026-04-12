@@ -121,3 +121,4 @@ class TestListUtils:
         """Test calculating average of empty list raises ValueError."""
         with pytest.raises(ValueError, match="List cannot be empty"):
             ListUtils.calculate_average([])
+#hi
